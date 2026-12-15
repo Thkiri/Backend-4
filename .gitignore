@@ -1,0 +1,25 @@
+# Entorno virtual (Rúbrica Hito 4 - Checklist Entregables)
+.venv/
+
+# Material de evaluación local (solicitado)
+data/
+
+# Front-End desacoplado (tiene su propio repo oficial del docente)
+frontend/
+
+# Scripts auxiliares locales (solicitado)
+*.bat
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Base de datos local y logs de Django
+db.sqlite3
+*.log
+
+# Archivos del sistema operativo / IDE
+.DS_Store
+Thumbs.db
+.vscode/
